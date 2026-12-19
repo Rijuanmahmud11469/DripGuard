@@ -1,0 +1,18 @@
+# build output
+standalone/build/
+standalone/build_clang/
+verification/sim
+verification/sim_log.csv
+*.o
+*.elf
+*.map
+# Keil uVision
+Objects/
+Listings/
+*.uvguix.*
+*.uvoptx
+*.bak
+*.dep
+# OS
+.DS_Store
+Thumbs.db

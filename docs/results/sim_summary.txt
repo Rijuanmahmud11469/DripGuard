@@ -1,0 +1,8 @@
+normal 120 mL/h + bag lowered avg after settle  119.4 mL/h (target 120) err -0.52% | alarm=none       at   -1.0s | mean |1-min err| 0.71% | first within 5% at 120s | counted 59.5 mL vs true 59.4 mL
+target change 120->200       avg after settle  199.5 mL/h (target 200) err -0.24% | alarm=none       at   -1.0s | mean |1-min err| 2.50% | first within 5% at 120s | counted 86.0 mL vs true 86.0 mL
+occlusion at 300 s           avg after settle    0.0 mL/h (target 120) err -100.00% | alarm=OCCLUSION  at  313.8s | mean |1-min err| 100.00% | first within 5% at 120s | counted 9.7 mL vs true 9.7 mL
+tube slips out at 300 s      avg after settle 1042.5 mL/h (target 120) err +768.74% | alarm=FREE FLOW  at  300.9s | mean |1-min err| 772.05% | first within 5% at 120s | counted 96.6 mL vs true 96.6 mL
+bag 20 mL -> empty           avg after settle   61.8 mL/h (target 120) err -48.54% | alarm=BAG EMPTY  at  609.4s | mean |1-min err| 42.92% | first within 5% at 120s | counted 20.0 mL vs true 20.0 mL
+low rate 30 mL/h             avg after settle   29.7 mL/h (target 30) err -0.94% | alarm=none       at   -1.0s | mean |1-min err| 1.20% | first within 5% at 120s | counted 19.9 mL vs true 19.9 mL
+high rate 300 mL/h           avg after settle  299.1 mL/h (target 300) err -0.30% | alarm=none       at   -1.0s | mean |1-min err| 0.42% | first within 5% at 120s | counted 148.8 mL vs true 148.7 mL
+target change 200->60        avg after settle   59.8 mL/h (target 60) err -0.28% | alarm=none       at   -1.0s | mean |1-min err| 11.06% | first within 5% at 120s | counted 52.8 mL vs true 52.8 mL

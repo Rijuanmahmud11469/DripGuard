@@ -1,0 +1,2 @@
+PI mismatches: 0
+MA mismatches: 0
